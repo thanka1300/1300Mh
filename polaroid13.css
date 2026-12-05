@@ -1,0 +1,121 @@
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:wght@300;600;700&display=swap" rel="stylesheet">
+
+
+  :root {
+    --pc-color: #c1a171;
+    --pc-dark: #131313;
+    --pc-white: #ffffff;
+    --pc-font-title: 'Anton', sans-serif;
+    --pc-font-body: 'Chakra Petch', sans-serif;
+  }
+
+  .pc-wrap {
+    max-width: 700px;
+    min-height: 750px;
+    margin: 10px auto 0;
+    padding: 0 25px;
+    box-sizing: border-box;
+  }
+
+  .pc-hd {
+    padding: 25px 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .pc-hd-box {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    line-height: 1;
+  }
+
+  .pc-title {
+    font-family: var(--pc-font-title);
+    font-size: 50px;
+    letter-spacing: -2px;
+    transform: scaleY(1.18);
+    transform-origin: center;
+    background: linear-gradient(180deg, #ffffff 0%, #f1f1f1 55%, #cfcfcf 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.75));
+  }
+
+  .pc-tag {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: -6px;
+    padding: 4px 12px;
+    background: var(--pc-color);
+    color: var(--pc-white);
+    font-family: var(--pc-font-body);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+  }
+
+  .pc-arrow {
+    font-size: 9px;
+    line-height: 1;
+  }
+
+  .pc-frame {
+    max-width: 600px;
+    height: 350px;
+    background: url(https://iili.io/oohvVIt.png) center/cover;
+    margin: 0 auto 25px;
+    padding-top: 70px;
+  }
+
+  .pc-pic {
+    max-width: 450px;
+    height: 250px;
+    margin: 10px auto 0;
+    border-radius: 10px;
+    box-shadow: inset 0 25px 20px 0 rgb(22 22 22 / 50%);
+  }
+
+  .pc-body {
+    padding: 0 25px;
+    color: var(--pc-white);
+    font-family: var(--pc-font-body);
+    font-size: 16px;
+    text-align: justify;
+    font-weight: 300;
+    word-wrap: break-word;
+  }
+
+  .pc-bar {
+    width: 650px;
+    box-sizing: border-box;
+    background: var(--pc-color);
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    margin: 25px auto 0;
+  }
+
+  .pc-ico {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .pc-bar-txt {
+    flex: 1 1 auto;
+    color: var(--pc-dark);
+    font-family: var(--pc-font-body);
+    font-size: 16px;
+    line-height: 1.4;
+    word-wrap: break-word;
+    font-weight: 600;
+  }
