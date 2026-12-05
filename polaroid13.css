@@ -94,20 +94,21 @@
   }
 
   .pc-bar {
-    width: 650px;
+    width: 520px;
     box-sizing: border-box;
     background: var(--pc-color);
     padding: 8px 10px;
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 10px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
     margin: 25px auto 0;
   }
 
   .pc-ico {
-    width: 34px;
-    height: 34px;
+    flex: 0 0 35px;
+    width: 33px;
+    height: 33px;
     padding: 2px;
   }
 
