@@ -94,7 +94,7 @@
   }
 
   .pc-bar {
-    width: 520px;
+    max-width: 650px;
     box-sizing: border-box;
     background: var(--pc-color);
     padding: 8px 10px;
