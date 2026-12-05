@@ -105,9 +105,9 @@
   }
 
   .pc-ico {
-    flex: 0 0 36px;
-    width: 36px;
-    height: 36px;
+    width: 34px;
+    height: 34px;
+    padding: 2px;
   }
 
   .pc-bar-txt {
