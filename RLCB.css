@@ -4,6 +4,7 @@
   --RLCB-color: #b23a3a;
 }
 
+
 #RLCB-w {
   max-width: 800px;
   width: 100%;
@@ -80,7 +81,6 @@
   left: 0;
   right: 0;
   height: 7px;
-  background: #b23a3a;
   background: var(--RLCB-color, #b23a3a);
   transform: translateY(-50%);
   z-index: 2;
@@ -92,7 +92,6 @@
   bottom: 0;
   left: 50%;
   width: 7px;
-  background: #b23a3a;
   background: var(--RLCB-color, #b23a3a);
   transform: translateX(-50%);
   z-index: 2;
@@ -107,7 +106,6 @@
 .RLCB-t {
   font-family: 'Great Vibes', cursive;
   font-size: 50px;
-  color: #b23a3a;
   color: var(--RLCB-color, #b23a3a);
   line-height: 1.1;
   margin-bottom: 16px;
