@@ -48,7 +48,7 @@
   max-width: 85%;
   height: 300px;
   margin: 0 auto;
-  background: url(https://iili.io/oIqZxiQ.png) center bottom/contain no-repeat;
+  background: url(https://iili.io/oI75hss.png) center bottom/contain no-repeat;
   position: relative;
   z-index: 3;
 }
@@ -57,11 +57,11 @@
   width: 220px;
   height: 40px;
   background-color: var(--RLCB-color, #b23a3a);
-  -webkit-mask-image: url(https://iili.io/oIqZxiQ.png);
+  -webkit-mask-image: url(https://iili.io/oI75hss.png);
   -webkit-mask-position: center bottom;
   -webkit-mask-size: contain;
   -webkit-mask-repeat: no-repeat;
-  mask-image: url(https://iili.io/oIqZxiQ.png);
+  mask-image: url(https://iili.io/oI75hss.png);
   mask-position: center bottom;
   mask-size: contain;
   mask-repeat: no-repeat;
