@@ -45,19 +45,14 @@
 .RLCB-br { bottom: 10px; right: 10px; }
 
 .RLCB-rb {
+  display: block;
   width: 530px;
   max-width: 85%;
   height: 300px;
   margin: 0 auto;
   background-color: var(--RLCB-color, #b23a3a);
-  -webkit-mask-image: url(https://iili.io/oIqZxiQ.png);
-  -webkit-mask-position: center;
-  -webkit-mask-size: contain;
-  -webkit-mask-repeat: no-repeat;
-  mask-image: url(https://iili.io/oIqZxiQ.png);
-  mask-position: center;
-  mask-size: contain;
-  mask-repeat: no-repeat;
+  -webkit-mask: url('https://iili.io/oIqZxiQ.png') center / contain no-repeat;
+  mask: url('https://iili.io/oIqZxiQ.png') center / contain no-repeat;
   position: relative;
   z-index: 3;
 }
