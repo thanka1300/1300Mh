@@ -48,17 +48,18 @@
   max-width: 85%;
   height: 300px;
   margin: 0 auto;
-  background-color: var(--RLCB-color);
-  -webkit-mask-image: url(https://iili.io/oI75hss.png);
-  -webkit-mask-position: center;
-  -webkit-mask-size: contain;
-  -webkit-mask-repeat: no-repeat;
-  mask-image: url(https://iili.io/oI75hss.png);
-  mask-position: center;
-  mask-size: contain;
-  mask-repeat: no-repeat;
+  background: url(https://iili.io/nOtLl7j.png) center bottom/contain no-repeat;
   position: relative;
   z-index: 3;
+}
+
+.RLCB-rb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--RLCB-color, #b23a3a);
+  mix-blend-mode: screen;
+  pointer-events: none;
 }
 
 .RLCB-g {
