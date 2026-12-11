@@ -50,11 +50,11 @@
   height: 300px;
   margin: 0 auto;
   background-color: var(--RLCB-color, #b23a3a);
-  -webkit-mask-image: url("https://iili.io/oI147F2.png");
+  -webkit-mask-image: url(https://i.ibb.co/rRyBkBsg/o-Iq-Zxi-Q-1.png);
   -webkit-mask-position: center bottom;
   -webkit-mask-size: contain;
   -webkit-mask-repeat: no-repeat;
-  mask-image: url("https://iili.io/oI147F2.png");
+  mask-image: url(https://i.ibb.co/rRyBkBsg/o-Iq-Zxi-Q-1.png);
   mask-position: center bottom;
   mask-size: contain;
   mask-repeat: no-repeat;
