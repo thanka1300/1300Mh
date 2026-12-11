@@ -49,8 +49,8 @@
   height:300px;
   margin:0 auto;
   background: var(--RLCB-color, #b23a3a);
-  -webkit-mask: url('https://iili.io/oIqZxiQ.png') center bottom/cover;
-  mask: url('https://iili.io/oIqZxiQ.png') center bottom/cover;
+  -webkit-mask: url(https://iili.io/oI147F2.png) center bottom/cover;
+  mask: url(https://iili.io/oI147F2.png) center bottom/cover;
   position: relative;
   z-index: 3;
 }
