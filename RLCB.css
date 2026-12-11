@@ -119,7 +119,7 @@
   max-width: 650px;
   margin: 0 auto;
   text-align: justify;
-  font-family: 'Bai Jamjuree', 'Cormorant Garamond', sans-serif;
+  font-family: 'Bai Jamjuree', sans-serif;
 }
 
 .RLCB-n {
@@ -127,4 +127,6 @@
   text-align: center;
   font-weight: bold;
   margin-top: 25px;
+  border-top :2px solid #b58938;
+  padding-top:10px;
 }
