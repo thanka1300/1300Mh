@@ -127,6 +127,6 @@
   text-align: center;
   font-weight: bold;
   margin-top: 25px;
-  border-top :2px solid #b58938;
+  border-top :2px solid var(--RLCB-color);
   padding-top:10px;
 }
