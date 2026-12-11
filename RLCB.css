@@ -3,6 +3,7 @@
 :root,
 #RLCB-w {
   --RLCB-color: #b23a3a;
+  --RLCB-border: #b58938;
 }
 
 #RLCB-w {
@@ -18,14 +19,14 @@
   position: relative;
   padding: 10px;
   background: #faf4e1;
-  border: 4px solid #b58938;
+  border: 4px solid var(--RLCB-border, #b58938);
   border-radius: 10px;
   box-sizing: border-box;
 }
 
 .RLCB-f2 {
   padding: 36px 28px;
-  border: 2px solid #b58938;
+  border: 2px solid var(--RLCB-border, #b58938);
   border-radius: 6px;
   position: relative;
   box-sizing: border-box;
@@ -127,6 +128,6 @@
   text-align: center;
   font-weight: bold;
   margin-top: 25px;
-  border-top :2px solid var(--RLCB-color);
-  padding-top:10px;
+  border-top: 2px solid var(--RLCB-color, #b23a3a);
+  padding-top: 10px;
 }
