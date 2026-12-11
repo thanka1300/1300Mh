@@ -1,126 +1,117 @@
-@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Rubik+Lines&display=swap');
 
-#RLCB-w {
-  --RLCB-color: #b23a3a;
-  max-width: 800px;
-  width: 100%;
-  box-sizing: border-box;
-  border-radius: 15px;
-  padding: 25px;
-  margin: 0 auto;
+:root {
+  --main-color: #cbc8cc;
+  --sup-color: #cbc8cc;
+  --color-text: #cbc8cc;
+  --box-bg: #13131394;
+  --bg: url(https://i.ibb.co/PGqY2y2F/Black-Cream-Brutalist-Live-Rock-Poster.jpg);
+  --art: url(https://i.pinimg.com/1200x/eb/ef/8f/ebef8f1b1299fff8577c783633995aca.jpg);
+  --mask: url(https://iili.io/oomVqBt.png);
+}
+.box-bg {
+  background: var(--box-bg);
+  border: 1px solid var(--main-color);
+  padding: 15px;
 }
 
-.RLCB-f1 {
-  position: relative;
-  padding: 10px;
-  background: #faf4e1;
-  border: 4px solid #b58938;
-  border-radius: 10px;
-  box-sizing: border-box;
-}
-
-.RLCB-f2 {
-  padding: 36px 28px;
-  border: 2px solid #b58938;
-  border-radius: 6px;
-  position: relative;
-  box-sizing: border-box;
-}
-
-.RLCB-d {
-  position: absolute;
-  width: 5px;
-  height: 5px;
-  background: #9e7328;
-  transform: rotate(45deg);
-}
-
-.RLCB-tl { top: 10px; left: 10px; }
-.RLCB-tr { top: 10px; right: 10px; }
-.RLCB-bl { bottom: 10px; left: 10px; }
-.RLCB-br { bottom: 10px; right: 10px; }
-
-.RLCB-rb {
-  width: 530px;
-  max-width: 85%;
-  height: 300px;
-  margin: 0 auto;
-  background-color: var(--RLCB-color, #b23a3a);
-  -webkit-mask-image: url(https://iili.io/oI147F2.png);
-  -webkit-mask-position: center;
-  -webkit-mask-size: contain;
-  -webkit-mask-repeat: no-repeat;
-  mask-image: url(https://iili.io/oI147F2.png);
-  mask-position: center;
-  mask-size: contain;
-  mask-repeat: no-repeat;
-  position: relative;
-  z-index: 3;
-}
-
-.RLCB-g {
-  position: relative;
-  width: 411px;
-  max-width: 100%;
-  height: 411px;
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 36px;
-  margin: -250px auto 32px;
-  box-sizing: border-box;
-}
-
-.RLCB-lh {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  right: 0;
-  height: 7px;
-  background: var(--RLCB-color, #b23a3a);
-  transform: translateY(-50%);
-  z-index: 2;
-}
-
-.RLCB-lv {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 7px;
-  background: var(--RLCB-color, #b23a3a);
-  transform: translateX(-50%);
-  z-index: 2;
-}
-
-.RLCB-p {
-  width: 187.5px;
-  height: 187.5px;
-  box-sizing: border-box;
-}
-
-.RLCB-t {
-  font-family: 'Great Vibes', cursive;
-  font-size: 50px;
-  color: var(--RLCB-color, #b23a3a);
-  line-height: 1.1;
-  margin-bottom: 16px;
-  text-align: center;
-}
-
-.RLCB-b {
-  font-size: 16px;
-  line-height: 1.8;
-  color: #3d3a36;
+.poster {
   max-width: 650px;
+  background: var(--bg) center/cover;
+  border: 0.5px solid var(--main-color);
+  color: var(--color-text);
+  font-family: 'Archivo Black', sans-serif;
+  font-weight: 400;
+  padding: 30px;
   margin: 0 auto;
-  text-align: justify;
-  font-family: 'Bai Jamjuree', 'Cormorant Garamond', sans-serif;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-.RLCB-n {
-  font-size: 14px;
+.p-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.2rem;
+}
+.h-txt {
+  letter-spacing: 2px;
+  color: var(--sup-color);
+  text-transform: uppercase;
   text-align: center;
-  font-weight: bold;
-  margin-top: 25px;
+}
+
+.p-main {
+  display: flex;
+  justify-content: space-between;
+}
+.m-left {
+  max-width: 330px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.p-title {
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: 1px;
+  color: var(--sup-color);
+  text-transform: uppercase;
+}
+
+.player-box {
+  height: 80px;
+  border: 2px solid var(--main-color);
+  padding: 15px;
+  display: flex;
+}
+.p-wrap {
+  display: flex;
+  align-items: center;
+  margin: auto;
+}
+.art {
+  width: 70px;
+  height: 70px;
+  background: var(--art) center/cover;
+}
+.ctrl {
+  display: flex;
+  flex-direction: column;
+  margin-left: 5px;
+}
+.song {
+  padding: 5px;
+  font-family: 'Google Sans', sans-serif;
+  text-align: center;
+  color: var(--color-text);
+  font-size: 13px;
+}
+.wave {
+  width: 220px;
+  height: 40px;
+  background-color: var(--sup-color);
+  mask: var(--mask) center/cover;
+  -webkit-mask: var(--mask) center/cover;
+}
+.m-right {
+  width: 200px;
+  height: 200px;
+  border: 2px solid var(--main-color);
+  margin-left: 20px;
+}
+
+.p-content, .p-foot {
+  font-family: 'Google Sans', sans-serif;
+  line-height: 1.8;
+  font-size: 18px;
+}
+.p-content {
+  min-height: 120px;
+  text-align: justify;
+}
+.p-foot {
+  text-align: center;
 }
