@@ -4,6 +4,7 @@
 #RLCB-w {
   --RLCB-color: #b23a3a;
   --RLCB-border: #b58938;
+  --RLCB-text: #3d3a36;
 }
 
 #RLCB-w {
@@ -116,7 +117,7 @@
 .RLCB-b {
   font-size: 16px;
   line-height: 1.8;
-  color: #3d3a36;
+  color: var(--RLCB-text);
   max-width: 650px;
   margin: 0 auto;
   text-align: justify;
