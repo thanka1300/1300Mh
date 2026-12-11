@@ -1,9 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap');
- 
-:root {
+
+:root,
+#RLCB-w {
   --RLCB-color: #b23a3a;
 }
-
 
 #RLCB-w {
   max-width: 800px;
@@ -45,12 +45,19 @@
 .RLCB-br { bottom: 10px; right: 10px; }
 
 .RLCB-rb {
-  width:300px;
-  height:300px;
-  margin:0 auto;
-  background: var(--RLCB-color, #b23a3a);
-  -webkit-mask: url(https://iili.io/oI147F2.png) center bottom/cover;
-  mask: url(https://iili.io/oI147F2.png) center bottom/cover;
+  display: block;
+  width: 300px;
+  height: 300px;
+  margin: 0 auto;
+  background-color: var(--RLCB-color, #b23a3a);
+  -webkit-mask-image: url("https://iili.io/oI147F2.png");
+  -webkit-mask-position: center bottom;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-image: url("https://iili.io/oI147F2.png");
+  mask-position: center bottom;
+  mask-size: contain;
+  mask-repeat: no-repeat;
   position: relative;
   z-index: 3;
 }
