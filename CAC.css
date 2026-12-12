@@ -133,10 +133,19 @@
   min-width: 0;
   padding-top: 11px;
   cursor: pointer;
+  transition: transform .32s cubic-bezier(.2, 1.25, .4, 1);
 }
 
 .ac-row-bot .pin-card {
   flex: 0 0 23.5%;
+}
+
+.pin-card:hover {
+  transform: translateY(-9px) rotate(-2.5deg);
+}
+
+.pin-card-r:hover {
+  transform: translateY(-9px) rotate(2.5deg);
 }
 
 .pin-head {
@@ -162,17 +171,12 @@
   text-shadow: none;
   line-height: 1.8;
   box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 0 10px rgba(245, 223, 120, .22);
-  transition: transform .32s cubic-bezier(.2, 1.25, .4, 1), box-shadow .28s ease;
+  transition: box-shadow .28s ease;
   box-sizing: border-box;
 }
 
 .pin-card:hover .pin-paper {
-  transform: translateY(-9px) rotate(-2.5deg);
   box-shadow: 0 14px 24px rgba(0, 0, 0, .38), inset 0 0 10px rgba(245, 223, 120, .25);
-}
-
-.pin-card-r:hover .pin-paper {
-  transform: translateY(-9px) rotate(2.5deg);
 }
 
 /* Pin Color Themes */
