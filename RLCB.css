@@ -76,11 +76,11 @@
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 8.75%;
-  margin: -60% auto 32px;
+  margin: -52% auto 32px;
   box-sizing: border-box;
 }
 
-@media (min-width: 520px) {
+@media (min-width: 620px) {
   .RLCB-g {
     margin-top: -250px;
   }
@@ -145,14 +145,14 @@
   padding-top: 10px;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 560px) {
   #RLCB-w {
-    padding: 12px;
+    padding: 14px;
   }
   .RLCB-f2 {
     padding: 24px 16px;
   }
   .RLCB-t {
-    font-size: 38px;
+    font-size: 40px;
   }
 }
