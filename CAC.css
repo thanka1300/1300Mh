@@ -164,17 +164,17 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   width: 100%;
-  aspect-ratio: 200 / 250;
-  padding: 18px 12px 12px;
+  height: 100%;
+  padding: 18px 10px 14px;
   border-radius: 8px;
   border: 3px solid #f5df78;
   background: #fffdf0;
   color: #2b3a32;
   text-shadow: none;
   text-align: center;
-  line-height: 1.5;
+  line-height: 1.45;
   box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 0 10px rgba(245, 223, 120, .22);
   transition: box-shadow .28s ease;
   box-sizing: border-box;
@@ -185,17 +185,23 @@
 }
 
 .pin-img {
+  flex-shrink: 0;
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 6px;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
   box-sizing: border-box;
 }
 
 .pin-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 auto;
   font-weight: 700;
-  font-size: 15px;
+  font-size: 14px;
+  word-break: break-word;
 }
 
 /* Pin Color Themes */
