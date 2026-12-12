@@ -241,13 +241,49 @@
 }
 
 /* Sync Heading Color with Pin Theme */
-.p-red .ac-h2 { color: #ff8a93; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
-.p-ora .ac-h2 { color: #ffb978; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
-.p-yel .ac-h2 { color: #ffe680; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
-.p-gre .ac-h2 { color: #82e09e; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
-.p-blu .ac-h2 { color: #82b8ff; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
-.p-pur .ac-h2 { color: #c59eff; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
-.p-gry .ac-h2 { color: #cfd6de; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-red .ac-h2 { color: #ff8a93 !important; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-ora .ac-h2 { color: #ffb978 !important; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-yel .ac-h2 { color: #ffe680 !important; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-gre .ac-h2 { color: #82e09e !important; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-blu .ac-h2 { color: #82b8ff !important; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-pur .ac-h2 { color: #c59eff !important; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-gry .ac-h2 { color: #cfd6de !important; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+
+/* Sync Candy Frame with Pin Theme */
+.ac-wrap.p-red {
+  border-color: #d44653;
+  background: repeating-linear-gradient(-45deg, #fa717d, #fa717d 14px, #fff 14px, #fff 28px);
+}
+
+.ac-wrap.p-ora {
+  border-color: #c96a1e;
+  background: repeating-linear-gradient(-45deg, #faae66, #faae66 14px, #fff 14px, #fff 28px);
+}
+
+.ac-wrap.p-yel {
+  border-color: #c49a18;
+  background: repeating-linear-gradient(-45deg, #f7d854, #f7d854 14px, #fff 14px, #fff 28px);
+}
+
+.ac-wrap.p-gre {
+  border-color: #2e8549;
+  background: repeating-linear-gradient(-45deg, #6dcf8b, #6dcf8b 14px, #fff 14px, #fff 28px);
+}
+
+.ac-wrap.p-blu {
+  border-color: #2b63ab;
+  background: repeating-linear-gradient(-45deg, #6ba7f2, #6ba7f2 14px, #fff 14px, #fff 28px);
+}
+
+.ac-wrap.p-pur {
+  border-color: #693fa8;
+  background: repeating-linear-gradient(-45deg, #b488f2, #b488f2 14px, #fff 14px, #fff 28px);
+}
+
+.ac-wrap.p-gry {
+  border-color: #5c6570;
+  background: repeating-linear-gradient(-45deg, #abb3bd, #abb3bd 14px, #fff 14px, #fff 28px);
+}
 
 /* Footer Note */
 .ac-foot {
