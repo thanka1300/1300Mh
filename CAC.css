@@ -240,6 +240,15 @@
   border-color: #626b75;
 }
 
+/* Sync Heading Color with Pin Theme */
+.p-red .ac-h2 { color: #ff8a93; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-ora .ac-h2 { color: #ffb978; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-yel .ac-h2 { color: #ffe680; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-gre .ac-h2 { color: #82e09e; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-blu .ac-h2 { color: #82b8ff; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-pur .ac-h2 { color: #c59eff; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+.p-gry .ac-h2 { color: #cfd6de; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
+
 /* Footer Note */
 .ac-foot {
   margin: 20px 0 10px;
