@@ -161,6 +161,10 @@
 }
 
 .pin-paper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   width: 100%;
   aspect-ratio: 200 / 250;
   padding: 18px 12px 12px;
@@ -169,7 +173,8 @@
   background: #fffdf0;
   color: #2b3a32;
   text-shadow: none;
-  line-height: 1.8;
+  text-align: center;
+  line-height: 1.5;
   box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 0 10px rgba(245, 223, 120, .22);
   transition: box-shadow .28s ease;
   box-sizing: border-box;
@@ -177,6 +182,20 @@
 
 .pin-card:hover .pin-paper {
   box-shadow: 0 14px 24px rgba(0, 0, 0, .38), inset 0 0 10px rgba(245, 223, 120, .25);
+}
+
+.pin-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+.pin-label {
+  font-weight: 700;
+  font-size: 15px;
 }
 
 /* Pin Color Themes */
