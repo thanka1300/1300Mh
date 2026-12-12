@@ -50,7 +50,9 @@
 .RLCB-rb {
   display: block;
   width: 300px;
-  height: 300px;
+  max-width: 75%;
+  aspect-ratio: 1 / 1;
+  height: auto;
   margin: 0 auto;
   background-color: var(--RLCB-color, #b23a3a);
   -webkit-mask-image: url(https://i.ibb.co/rRyBkBsg/o-Iq-Zxi-Q-1.png);
@@ -69,13 +71,19 @@
   position: relative;
   width: 411px;
   max-width: 100%;
-  height: 411px;
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 36px;
-  margin: -250px auto 32px;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8.75%;
+  margin: -60% auto 32px;
   box-sizing: border-box;
+}
+
+@media (min-width: 520px) {
+  .RLCB-g {
+    margin-top: -250px;
+  }
 }
 
 .RLCB-lh {
@@ -101,8 +109,11 @@
 }
 
 .RLCB-p {
-  width: 187.5px;
-  height: 187.5px;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  display: block;
   box-sizing: border-box;
 }
 
@@ -118,7 +129,7 @@
 .RLCB-b {
   font-size: 16px;
   line-height: 1.8;
-  color: var(--RLCB-text);
+  color: var(--RLCB-text, #3d3a36);
   max-width: 650px;
   margin: 0 auto;
   text-align: justify;
@@ -132,4 +143,16 @@
   margin-top: 25px;
   border-top: 2px solid var(--RLCB-color, #b23a3a);
   padding-top: 10px;
+}
+
+@media (max-width: 480px) {
+  #RLCB-w {
+    padding: 12px;
+  }
+  .RLCB-f2 {
+    padding: 24px 16px;
+  }
+  .RLCB-t {
+    font-size: 38px;
+  }
 }
