@@ -285,6 +285,42 @@
   background: repeating-linear-gradient(-45deg, #abb3bd, #abb3bd 14px, #fff 14px, #fff 28px);
 }
 
+/* Sync Inner Trim (.ac-mint) with Pin Theme */
+.p-red .ac-mint {
+  border-color: #ffeef0;
+  background: #f5c6cb;
+}
+
+.p-ora .ac-mint {
+  border-color: #fff3e6;
+  background: #f7d5b2;
+}
+
+.p-yel .ac-mint {
+  border-color: #fffbe6;
+  background: #f5e6a8;
+}
+
+.p-gre .ac-mint {
+  border-color: #ebfaf1;
+  background: #c3ebd3;
+}
+
+.p-blu .ac-mint {
+  border-color: #edf5ff;
+  background: #c4dbf7;
+}
+
+.p-pur .ac-mint {
+  border-color: #f5efff;
+  background: #dcc8f7;
+}
+
+.p-gry .ac-mint {
+  border-color: #f4f6f8;
+  background: #d5dbe0;
+}
+
 /* Sync Board Paper Background with Pin Theme */
 .p-red .ac-board {
   border-color: #8f3d46;
@@ -319,6 +355,42 @@
 .p-gry .ac-board {
   border-color: #5a6169;
   background: linear-gradient(180deg, #34383d, #40454c);
+}
+
+/* Sync Pin Paper Border with Pin Theme */
+.p-red .pin-paper {
+  border-color: #f78d96;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 0 10px rgba(247, 141, 150, .22);
+}
+
+.p-ora .pin-paper {
+  border-color: #f7b377;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 0 10px rgba(247, 179, 119, .22);
+}
+
+.p-yel .pin-paper {
+  border-color: #f5df78;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 0 10px rgba(245, 223, 120, .22);
+}
+
+.p-gre .pin-paper {
+  border-color: #7cd498;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 0 10px rgba(124, 212, 152, .22);
+}
+
+.p-blu .pin-paper {
+  border-color: #7cb2f5;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 0 10px rgba(124, 178, 245, .22);
+}
+
+.p-pur .pin-paper {
+  border-color: #bf98f5;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 0 10px rgba(191, 152, 245, .22);
+}
+
+.p-gry .pin-paper {
+  border-color: #b7c0c9;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 0 10px rgba(183, 192, 201, .22);
 }
 
 /* Footer Note */
