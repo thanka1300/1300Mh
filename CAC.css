@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&display=swap');
 
-/* Outer Candy Frame & Green Board */
+/* Outer Candy Frame & Board */
 .ac-wrap {
   max-width: 1000px;
   width: 100%;
@@ -283,6 +283,42 @@
 .ac-wrap.p-gry {
   border-color: #5c6570;
   background: repeating-linear-gradient(-45deg, #abb3bd, #abb3bd 14px, #fff 14px, #fff 28px);
+}
+
+/* Sync Board Paper Background with Pin Theme */
+.p-red .ac-board {
+  border-color: #8f3d46;
+  background: linear-gradient(180deg, #4f252a, #5e2d33);
+}
+
+.p-ora .ac-board {
+  border-color: #8c5527;
+  background: linear-gradient(180deg, #523218, #633d1e);
+}
+
+.p-yel .ac-board {
+  border-color: #877122;
+  background: linear-gradient(180deg, #4d4115, #5e4f1a);
+}
+
+.p-gre .ac-board {
+  border-color: #488a65;
+  background: linear-gradient(180deg, #2d523f, #37614b);
+}
+
+.p-blu .ac-board {
+  border-color: #3c6594;
+  background: linear-gradient(180deg, #233b57, #2c496b);
+}
+
+.p-pur .ac-board {
+  border-color: #63468c;
+  background: linear-gradient(180deg, #3b2954, #483266);
+}
+
+.p-gry .ac-board {
+  border-color: #5a6169;
+  background: linear-gradient(180deg, #34383d, #40454c);
 }
 
 /* Footer Note */
