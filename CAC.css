@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&display=swap');
+
+/* Outer Candy Frame & Green Board */
+.ac-wrap {
+  max-width: 1000px;
+  width: 100%;
+  margin: 20px auto 0;
+  padding: 14px;
+  border-radius: 28px;
+  border: 2.5px solid #d44653;
+  background: repeating-linear-gradient(-45deg, #fa717d, #fa717d 14px, #fff 14px, #fff 28px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .22);
+  box-sizing: border-box;
+}
+
+.ac-mint {
+  padding: 4px;
+  border-radius: 18px;
+  border: 1.5px solid #ebfaf1;
+  background: #c3ebd3;
+  box-sizing: border-box;
+}
+
+.ac-board {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 2.5px solid #488a65;
+  background: linear-gradient(180deg, #2d523f, #37614b);
+  color: #f8fff9;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+  font-family: 'Bai Jamjuree', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: justify;
+  line-height: 1.8;
+  box-sizing: border-box;
+}
+
+.ac-bg {
+  position: absolute;
+  inset: 0;
+  background: url(https://iili.io/oTxnQ6B.png) top center / 100% auto repeat-y;
+  opacity: .15;
+  pointer-events: none;
+}
+
+.ac-inner {
+  position: relative;
+  z-index: 1;
+  padding: 50px 36px;
+  box-sizing: border-box;
+}
+
+/* Header, Lead & Dividers */
+.ac-hero {
+  width: 60%;
+  margin: -50px auto -10px;
+}
+
+.ac-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ac-lead {
+  text-indent: 50px;
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+.ac-lead-end {
+  margin-bottom: 32px;
+}
+
+.ac-div {
+  height: 10px;
+  margin: 22px 0;
+  border-radius: 999px;
+  background: repeating-linear-gradient(-45deg, #fa717d, #fa717d 10px, #fff 10px, #fff 20px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .2);
+}
+
+/* Section Headings & Dark Overlay Boxes */
+.ac-h2 {
+  margin: 20px 0 10px;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.ac-h2-c {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.ac-box {
+  padding: 16px 20px;
+  border-radius: 14px;
+  border: 1.5px solid rgba(0, 0, 0, .45);
+  background: rgba(15, 24, 19, .52);
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, .35);
+  box-sizing: border-box;
+}
+
+.ac-box-grid {
+  padding: 16px;
+}
+
+/* 7-Color Pin Grid & Hover Animation */
+.ac-grid-wrap {
+  width: 100%;
+  max-width: 848px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.ac-row {
+  display: flex;
+  justify-content: center;
+  gap: 2%;
+}
+
+.ac-row-top {
+  margin-bottom: 20px;
+}
+
+.pin-card {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  padding-top: 11px;
+  cursor: pointer;
+}
+
+.ac-row-bot .pin-card {
+  flex: 0 0 23.5%;
+}
+
+.pin-head {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 3px solid;
+  transform: translateX(-50%);
+}
+
+.pin-paper {
+  width: 100%;
+  aspect-ratio: 200 / 250;
+  padding: 18px 12px 12px;
+  border-radius: 8px;
+  border: 3px solid #f5df78;
+  background: #fffdf0;
+  color: #2b3a32;
+  text-shadow: none;
+  line-height: 1.8;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .22), inset 0 0 10px rgba(245, 223, 120, .22);
+  transition: transform .32s cubic-bezier(.2, 1.25, .4, 1), box-shadow .28s ease;
+  box-sizing: border-box;
+}
+
+.pin-card:hover .pin-paper {
+  transform: translateY(-9px) rotate(-2.5deg);
+  box-shadow: 0 14px 24px rgba(0, 0, 0, .38), inset 0 0 10px rgba(245, 223, 120, .25);
+}
+
+.pin-card-r:hover .pin-paper {
+  transform: translateY(-9px) rotate(2.5deg);
+}
+
+/* Pin Color Themes */
+.p-red .pin-head {
+  background: radial-gradient(circle at 32% 28%, #ffd1d1, #f77c7c 58%, #cf4c4c);
+  border-color: #b83d3d;
+}
+
+.p-ora .pin-head {
+  background: radial-gradient(circle at 32% 28%, #ffebd1, #faae66 58%, #db7e32);
+  border-color: #c26921;
+}
+
+.p-yel .pin-head {
+  background: radial-gradient(circle at 32% 28%, #fffbe0, #fae073 58%, #dbb637);
+  border-color: #c49f25;
+}
+
+.p-gre .pin-head {
+  background: radial-gradient(circle at 32% 28%, #d6fae2, #6dcf8b 58%, #3fa15e);
+  border-color: #328a4e;
+}
+
+.p-blu .pin-head {
+  background: radial-gradient(circle at 32% 28%, #d6e8ff, #6ba7f2 58%, #3c7ac9);
+  border-color: #2e65ad;
+}
+
+.p-pur .pin-head {
+  background: radial-gradient(circle at 32% 28%, #ede0ff, #b488f2 58%, #8354c7);
+  border-color: #6d42ad;
+}
+
+.p-gry .pin-head {
+  background: radial-gradient(circle at 32% 28%, #f2f4f7, #abb3bd 58%, #77808a);
+  border-color: #626b75;
+}
+
+/* Footer Note */
+.ac-foot {
+  margin: 20px 0 10px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
