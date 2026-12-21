@@ -67,7 +67,7 @@
 .Maplepaper {
   max-width: 900px;
   min-height: 300px;
-  background: url(https://iili.io/fmqHvYx.md.png) 50% 0%/cover;
+  background: #f9f9f9;
   padding:100px 25px 35px;
   margin:auto;
 }
@@ -136,7 +136,7 @@
 #Maplerd10main.maple-dark,
 #Maplerd10main.maple-dark .Maplepaper,
 .maple-dark .Maplepaper {
-  background: linear-gradient(rgba(25, 25, 28, 0.90), rgba(25, 25, 28, 0.90)), url(https://iili.io/fmqHvYx.md.png) 50% 0%/cover;
+  background: #19191c;
 }
 
 .maple-dark .nametag,
