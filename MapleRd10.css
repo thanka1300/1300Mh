@@ -1,29 +1,34 @@
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
 
-/* 1. ค่าตั้งต้นของ .Maplepaper และธีมหลัก (โหมดสว่าง #f9f9f9) */
-.Maplepaper,
-.maple-theme {
-  --maple-bg: #f9f9f9;
-  --maple-color-head: #636363;   /* กลุ่ม 1: .mapledisname + .mapletitle */
-  --maple-color-body: #636363;   /* กลุ่ม 2: .mapletxrole + .mapleno */
-  --maple-color-meta: #ffffff;   /* กลุ่ม 3: .nametag + .datetag + .maplebot */
-  --maple-line: #636363;
-  --maple-border: #ffffff;
-  --maple-shadow: #131313;
+/* โหมดสว่าง (ค่าเริ่มต้น) */
+#Maplerd10main{
+--bg:#f9f9f9;
+--head:#636363;
+--body:#636363;
+--meta:#ffffff;
+--line:#636363;
+--bd:#ffffff;
+--sh:#131313;
 }
 
-/* 2. โหมดมืดเมื่อเสริมคลาส .maple-dark (#0f0f0f) */
-.maple-theme.maple-dark,
-.maple-dark .maple-theme,
-.Maplepaper.maple-dark,
-.maple-dark .Maplepaper {
-  --maple-bg: #0f0f0f;
-  --maple-color-head: #f0f0f0;
-  --maple-color-body: #d4d4d4;
-  --maple-color-meta: #e0e0e0;
-  --maple-line: #555555;
-  --maple-border: #2b2b2b;
-  --maple-shadow: #000000;
+/* โหมดมืด (ทำงานเมื่อใส่ class="maple-dark") */
+#Maplerd10main.maple-dark{
+--bg:#0f0f0f;
+--head:#f0f0f0;
+--body:#d4d4d4;
+--meta:#e0e0e0;
+--line:#555555;
+--bd:#2b2b2b;
+--sh:#000000;
+}
+
+/* ส่งต่อค่าตัวแปรไปยังกล่องพี่น้อง */
+#Maplerd10main ~ .Maplepaper{background:var(--bg)!important;}
+#Maplerd10main ~ .Maplepaper :is(.mapledisname,.mapletitle){color:var(--head)!important;}
+#Maplerd10main ~ .Maplepaper :is(.mapletxrole,.mapleno){color:var(--body)!important;}
+#Maplerd10main :is(.nametag,.datetag),#Maplerd10main ~ .maplebot{color:var(--meta)!important;}
+#Maplerd10main ~ .Maplepaper :is(.lineheight,.lineheight2){background:var(--line)!important;}
+#Maplerd10main ~ .Maplepaper :is(.Mapleig1,.Mapleig2,.Mapleig3){border-color:var(--bd)!important;filter:drop-shadow(0 0 12px var(--sh))!important;}
 }
 
 /* 3. โครงสร้างหลัก */
