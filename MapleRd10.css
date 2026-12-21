@@ -5,6 +5,7 @@
   --maple-bg: #f9f9f9;
   --maple-ink: #636363;
   --maple-light: #ffffff;
+  --maple-border: #ffffff;
   --maple-shadow: #131313;
   --maple-ease: 0.25s ease;
   --maple-frame-w: 950px;
@@ -69,7 +70,7 @@
 .Mapleig2,
 .Mapleig3 {
   aspect-ratio: 1/1;
-  border: 3px solid var(--maple-light);
+  border: 3px solid var(--maple-border);
   filter: drop-shadow(0 0 0.75rem var(--maple-shadow));
 }
 
@@ -145,6 +146,6 @@
 }
 
 .mapleno {
+  margin-top: 25px;
   font-weight: bold;
-  margin-top:25px;
 }
