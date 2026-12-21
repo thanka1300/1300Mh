@@ -1,36 +1,27 @@
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
 
-/* 1. ค่าตั้งต้นของ .Maplepaper และธีมหลัก (โหมดสว่าง #f9f9f9) */
-.Maplepaper,
-.maple-theme {
+:root {
+  --maple-font: 'Chakra Petch', sans-serif;
   --maple-bg: #f9f9f9;
-  --maple-color-head: #636363;   /* กลุ่ม 1: .mapledisname + .mapletitle */
-  --maple-color-body: #636363;   /* กลุ่ม 2: .mapletxrole + .mapleno */
-  --maple-color-meta: #ffffff;   /* กลุ่ม 3: .nametag + .datetag + .maplebot */
-  --maple-line: #636363;
-  --maple-border: #ffffff;
+  --maple-ink: #636363;
+  --maple-light: #ffffff;
   --maple-shadow: #131313;
+  --maple-ease: 0.25s ease;
+  --maple-frame-w: 950px;
+  --maple-radius: 15px;
 }
 
-/* 2. โหมดมืดเมื่อเสริมคลาส .maple-dark (#0f0f0f) */
-.maple-theme.maple-dark,
-.maple-dark .maple-theme,
-.Maplepaper.maple-dark,
-.maple-dark .Maplepaper {
-  --maple-bg: #0f0f0f;
-  --maple-color-head: #f0f0f0;
-  --maple-color-body: #d4d4d4;
-  --maple-color-meta: #e0e0e0;
-  --maple-line: #555555;
-  --maple-border: #2b2b2b;
-  --maple-shadow: #000000;
+.nametag, .datetag, .maplebot,
+.Mapleig1, .Mapleig2, .Mapleig3, .Maplepaper,
+.mapledisname, .mapletitle, .lineheight, .lineheight2,
+.mapletxrole, .mapleno {
+  transition: all var(--maple-ease);
 }
 
-/* 3. โครงสร้างหลัก */
 #Maplerd10main {
-  max-width: 950px;
+  max-width: var(--maple-frame-w);
   height: 250px;
-  border-radius: 15px 15px 0px 0px;
+  border-radius: var(--maple-radius) var(--maple-radius) 0px 0px;
   margin: auto;
 }
 
@@ -44,12 +35,22 @@
 }
 
 .nametag,
-.datetag {
+.datetag,
+.maplebot {
+  font-family: var(--maple-font);
   font-size: 18px;
   font-weight: 500;
-  font-family: 'Chakra Petch', sans-serif;
-  color: var(--maple-color-meta, #ffffff);
-  transition: color 0.25s ease;
+  color: var(--maple-light);
+}
+
+.maplebot {
+  max-width: var(--maple-frame-w);
+  height: 40px;
+  border-radius: 0px 0px var(--maple-radius) var(--maple-radius);
+  padding-top: 10px;
+  margin: auto;
+  text-align: center;
+  font-weight: 400;
 }
 
 .imageflex {
@@ -64,143 +65,86 @@
   margin: 0 auto;
 }
 
+.Mapleig1,
+.Mapleig2,
+.Mapleig3 {
+  aspect-ratio: 1/1;
+  border: 3px solid var(--maple-light);
+  filter: drop-shadow(0 0 0.75rem var(--maple-shadow));
+}
+
 .Mapleig1 {
   width: 92%;
-  aspect-ratio: 1/1;
-  border: 3px solid var(--maple-border, #ffffff);
   transform: translate(2rem, 0rem) rotate(-19deg);
-  filter: drop-shadow(0 0 0.75rem var(--maple-shadow, #131313));
-  transition: border-color 0.25s ease, filter 0.25s ease;
 }
 
 .Mapleig2 {
   width: 100%;
-  aspect-ratio: 1/1;
-  border: 3px solid var(--maple-border, #ffffff);
   position: relative;
   z-index: 9999;
-  filter: drop-shadow(0 0 0.75rem var(--maple-shadow, #131313));
-  transition: border-color 0.25s ease, filter 0.25s ease;
 }
 
 .Mapleig3 {
   width: 92%;
-  aspect-ratio: 1/1;
-  border: 3px solid var(--maple-border, #ffffff);
   transform: translate(-2rem, 0rem) rotate(19deg);
-  filter: drop-shadow(0 0 0.75rem var(--maple-shadow, #131313));
-  transition: border-color 0.25s ease, filter 0.25s ease;
 }
 
 .Maplepaper {
   max-width: 900px;
   min-height: 300px;
-  background: #f9f9f9;
-  background: var(--maple-bg, #f9f9f9);
+  background: var(--maple-bg);
   padding: 100px 25px 35px;
   margin: auto;
-  transition: background 0.25s ease;
+}
+
+.mapledisname,
+.mapletitle {
+  max-width: 90%;
+  color: var(--maple-ink);
+  font-family: var(--maple-font);
+  text-align: center;
 }
 
 .mapledisname {
-  max-width: 90%;
   margin: -200px auto 0px;
-  color: var(--maple-color-head, #636363);
-  font-family: 'Chakra Petch', sans-serif;
   font-size: 25px;
-  text-align: center;
   font-weight: bold;
-  transition: color 0.25s ease;
 }
 
 .mapletitle {
-  max-width: 90%;
   margin: auto;
-  color: var(--maple-color-head, #636363);
-  font-family: 'Chakra Petch', sans-serif;
   font-size: 18px;
-  text-align: center;
-  transition: color 0.25s ease;
 }
 
-.lineheight {
-  width: 2px;
-  height: 50px;
-  background: var(--maple-line, #636363);
-  margin: auto;
-  transition: background 0.25s ease;
-}
-
+.lineheight,
 .lineheight2 {
   width: 2px;
   height: 50px;
-  background: var(--maple-line, #636363);
+  background: var(--maple-ink);
+}
+
+.lineheight {
+  margin: auto;
+}
+
+.lineheight2 {
   margin: 20px auto;
-  transition: background 0.25s ease;
+}
+
+.mapletxrole,
+.mapleno {
+  color: var(--maple-ink);
+  font-family: var(--maple-font);
+  font-size: 18px;
 }
 
 .mapletxrole {
   max-width: 85%;
   margin: 0px auto;
-  color: var(--maple-color-body, #636363);
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: 18px;
   text-align: justify;
-  transition: color 0.25s ease;
 }
 
 .mapleno {
-  color: var(--maple-color-body, #636363);
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: 18px;
   font-weight: bold;
-  transition: color 0.25s ease;
-}
-
-.maplebot {
-  max-width: 950px;
-  height: 40px;
-  border-radius: 0px 0px 15px 15px;
-  padding-top: 10px;
-  margin: auto;
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: 18px;
-  text-align: center;
-  color: var(--maple-color-meta, #ffffff);
-  transition: color 0.25s ease;
-}
-
-/* 4. กฎทับไฟล์ MapleRd10.css ภายนอก (หากยังลิงก์ไฟล์เดิมไว้) */
-.maple-theme .Maplepaper,
-.Maplepaper.maple-dark,
-.maple-dark .Maplepaper {
-  background: var(--maple-bg, #f9f9f9) !important;
-}
-
-.maple-theme .mapledisname,
-.maple-theme .mapletitle {
-  color: var(--maple-color-head, #636363) !important;
-}
-
-.maple-theme .mapletxrole,
-.maple-theme .mapleno {
-  color: var(--maple-color-body, #636363) !important;
-}
-
-.maple-theme .nametag,
-.maple-theme .datetag,
-.maple-theme .maplebot {
-  color: var(--maple-color-meta, #ffffff) !important;
-}
-
-.maple-theme .lineheight,
-.maple-theme .lineheight2 {
-  background: var(--maple-line, #636363) !important;
-}
-
-.maple-theme .Mapleig1,
-.maple-theme .Mapleig2,
-.maple-theme .Mapleig3 {
-  border-color: var(--maple-border, #ffffff) !important;
-  filter: drop-shadow(0 0 0.75rem var(--maple-shadow, #131313)) !important;
+  margin-top:25px;
 }
