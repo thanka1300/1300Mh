@@ -1,171 +1,200 @@
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
 
+/* 1. ตัวแปรสีเริ่มต้น (โหมดสว่าง #f9f9f9) */
+.maple-theme {
+  --maple-bg: #f9f9f9;
+  --maple-color-head: #636363;   /* .mapledisname + .mapletitle */
+  --maple-color-body: #636363;   /* .mapletxrole + .mapleno */
+  --maple-color-meta: #ffffff;   /* .nametag + .datetag + .maplebot */
+  --maple-line: #636363;
+  --maple-border: #ffffff;
+  --maple-shadow: #131313;
+}
+
+/* 2. ตัวแปรสีเมื่อเสริมคลาส .maple-dark (โหมดมืด #0f0f0f) */
+.maple-theme.maple-dark,
+.maple-dark .maple-theme {
+  --maple-bg: #0f0f0f;
+  --maple-color-head: #f0f0f0;
+  --maple-color-body: #d4d4d4;
+  --maple-color-meta: #e0e0e0;
+  --maple-line: #555555;
+  --maple-border: #2b2b2b;
+  --maple-shadow: #000000;
+}
+
+/* 3. โครงสร้างหลัก */
 #Maplerd10main {
-  max-width:950px;
-  height:250px;
-  border-radius:15px 15px 0px 0px;
-  margin:auto;
+  max-width: 950px;
+  height: 250px;
+  border-radius: 15px 15px 0px 0px;
+  margin: auto;
 }
 
 .Mapleflex {
-  max-width:95%;
-  padding:10px;
-  margin:0px auto 30px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
+  max-width: 95%;
+  padding: 10px;
+  margin: 0px auto 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.nametag {
-  font-size:18px;
-  font-weight:500;
-  font-family:Chakra Petch, sans-serif;
-}
-
+.nametag,
 .datetag {
-  font-size:18px;
-  font-weight:500;
-  font-family: Chakra Petch, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  font-family: 'Chakra Petch', sans-serif;
+  color: var(--maple-color-meta);
+  transition: color 0.25s ease;
 }
 
 .imageflex {
-  max-width:80%;
-  display:flex;
-  flex-direction:row;
-  flex-wrap:nowrap;
+  max-width: 80%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
   align-items: flex-end;
   justify-content: center;
   transform: translate(0%, -220px);
-  align-content:flex-end;margin:0 auto;
+  align-content: flex-end;
+  margin: 0 auto;
 }
 
 .Mapleig1 {
-  width:92%;
+  width: 92%;
   aspect-ratio: 1/1;
-  border: 3px solid #fff;
-  transform: translate(2rem, -0rem) rotate(-19deg);
-  filter: drop-shadow(0 0 0.75rem #131313);
+  border: 3px solid var(--maple-border);
+  transform: translate(2rem, 0rem) rotate(-19deg);
+  filter: drop-shadow(0 0 0.75rem var(--maple-shadow));
+  transition: border-color 0.25s ease, filter 0.25s ease;
 }
 
 .Mapleig2 {
-  width:100%;
+  width: 100%;
   aspect-ratio: 1/1;
-  border: 3px solid #fff;
+  border: 3px solid var(--maple-border);
   position: relative;
   z-index: 9999;
-  filter: drop-shadow(0 0 0.75rem #131313);
+  filter: drop-shadow(0 0 0.75rem var(--maple-shadow));
+  transition: border-color 0.25s ease, filter 0.25s ease;
 }
 
 .Mapleig3 {
-  width:92%;
+  width: 92%;
   aspect-ratio: 1/1;
-  border: 3px solid #fff;
-  transform: translate(-2rem, -0rem) rotate(19deg);
-  filter: drop-shadow(0 0 0.75rem #131313);
+  border: 3px solid var(--maple-border);
+  transform: translate(-2rem, 0rem) rotate(19deg);
+  filter: drop-shadow(0 0 0.75rem var(--maple-shadow));
+  transition: border-color 0.25s ease, filter 0.25s ease;
 }
 
 .Maplepaper {
   max-width: 900px;
   min-height: 300px;
-  background: #f9f9f9;
-  padding:100px 25px 35px;
-  margin:auto;
+  background: var(--maple-bg);
+  padding: 100px 25px 35px;
+  margin: auto;
+  transition: background 0.25s ease;
 }
 
 .mapledisname {
-  max-width:90%;
-  margin:10px auto 0px; 
-  color: #636363;
-  font-family: Chakra Petch, sans-serif;
+  max-width: 90%;
+  margin: -200px auto 0px;
+  color: var(--maple-color-head);
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 25px;
   text-align: center;
-  font-weight:bold;
-  margin-top:-200px;
+  font-weight: bold;
+  transition: color 0.25s ease;
 }
 
 .mapletitle {
-  max-width:90%;
-  margin:auto;
-  color:#636363;
-  font-family:Chakra Petch, sans-serif;
-  font-size:18px;
-  text-align:center;
+  max-width: 90%;
+  margin: auto;
+  color: var(--maple-color-head);
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 18px;
+  text-align: center;
+  transition: color 0.25s ease;
 }
 
 .lineheight {
-  width:2px;
-  height:50px;
-  background:#636363;
-  margin:auto;
+  width: 2px;
+  height: 50px;
+  background: var(--maple-line);
+  margin: auto;
+  transition: background 0.25s ease;
 }
 
 .lineheight2 {
-  width:2px;
-  height:50px;
-  background:#636363;
-  margin:20px auto;
+  width: 2px;
+  height: 50px;
+  background: var(--maple-line);
+  margin: 20px auto;
+  transition: background 0.25s ease;
 }
 
 .mapletxrole {
-  max-width:85%;
-  margin:0px auto;
-  color:#636363;
-  font-family: Chakra Petch, sans-serif;
+  max-width: 85%;
+  margin: 0px auto;
+  color: var(--maple-color-body);
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 18px;
-  text-align:justify;
+  text-align: justify;
+  transition: color 0.25s ease;
 }
 
 .mapleno {
-  color:#636363;
-  font-family:Chakra Petch, sans-serif;
+  color: var(--maple-color-body);
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 18px;
-  font-weight:bold;
+  font-weight: bold;
+  transition: color 0.25s ease;
 }
 
 .maplebot {
   max-width: 950px;
   height: 40px;
-  border-radius:0px 0px 15px 15px;
-  padding-top:10px;
-  margin:auto;
-  font-family:Chakra Petch, sans-serif;
+  border-radius: 0px 0px 15px 15px;
+  padding-top: 10px;
+  margin: auto;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 18px;
-  text-align:center;
+  text-align: center;
+  color: var(--maple-color-meta);
+  transition: color 0.25s ease;
 }
 
-#Maplerd10main.maple-dark,
-#Maplerd10main.maple-dark .Maplepaper,
-.maple-dark .Maplepaper {
-  background: #19191c;
+/* 4. กฎทับไฟล์ MapleRd10.css ภายนอกตาม 3 กลุ่มสี */
+.maple-theme .Maplepaper {
+  background: var(--maple-bg) !important;
 }
 
-.maple-dark .nametag,
-.maple-dark .datetag,
-.maple-dark .maplebot {
-  color: #e0e0e0;
+.maple-theme .mapledisname,
+.maple-theme .mapletitle {
+  color: var(--maple-color-head) !important;
 }
 
-.maple-dark .mapledisname,
-.maple-dark .mapleno {
-  color: #f0f0f0;
+.maple-theme .mapletxrole,
+.maple-theme .mapleno {
+  color: var(--maple-color-body) !important;
 }
 
-.maple-dark .mapletitle {
-  color: #a8a8a8;
+.maple-theme .nametag,
+.maple-theme .datetag,
+.maple-theme .maplebot {
+  color: var(--maple-color-meta) !important;
 }
 
-.maple-dark .mapletxrole {
-  color: #d4d4d4;
+.maple-theme .lineheight,
+.maple-theme .lineheight2 {
+  background: var(--maple-line) !important;
 }
 
-.maple-dark .lineheight,
-.maple-dark .lineheight2 {
-  background: #555555;
-}
-
-.maple-dark .Mapleig1,
-.maple-dark .Mapleig2,
-.maple-dark .Mapleig3 {
-  border-color: #2b2b2b;
-  filter: drop-shadow(0 0 0.75rem #000000);
+.maple-theme .Mapleig1,
+.maple-theme .Mapleig2,
+.maple-theme .Mapleig3 {
+  border-color: var(--maple-border) !important;
+  filter: drop-shadow(0 0 0.75rem var(--maple-shadow)) !important;
 }
